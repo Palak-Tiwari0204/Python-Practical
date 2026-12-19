@@ -1,0 +1,95 @@
+{
+    "summary": {
+        "threshold": 60,
+        "overall": {
+            "count": 12,
+            "mean": 67.83,
+            "min": 39,
+            "max": 91
+        },
+        "by_branch": {
+            "CIVIL": {
+                "count": 2,
+                "mean": 64.0,
+                "min": 56,
+                "max": 72
+            },
+            "CSE": {
+                "count": 4,
+                "mean": 73.0,
+                "min": 45,
+                "max": 88
+            },
+            "ECE": {
+                "count": 3,
+                "mean": 68.0,
+                "min": 39,
+                "max": 91
+            },
+            "MECH": {
+                "count": 3,
+                "mean": 63.33,
+                "min": 59,
+                "max": 68
+            }
+        }
+    },
+    "records": [
+        {
+            "ID": "S01",
+            "Name": "Aarav Mehta",
+            "Branch": "CSE",
+            "Score": 82,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S02",
+            "Name": "Diya Patel",
+            "Branch": "ECE",
+            "Score": 74,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S04",
+            "Name": "Isha Nair",
+            "Branch": "MECH",
+            "Score": 68,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S05",
+            "Name": "Kabir Singh",
+            "Branch": "ECE",
+            "Score": 91,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S07",
+            "Name": "Vihaan Rao",
+            "Branch": "MECH",
+            "Score": 63,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S08",
+            "Name": "Anaya Das",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S09",
+            "Name": "Arjun Kapoor",
+            "Branch": "CIVIL",
+            "Score": 72,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S11",
+            "Name": "Dev Malhotra",
+            "Branch": "CSE",
+            "Score": 77,
+            "Status": "Pass"
+        }
+    ]
+}

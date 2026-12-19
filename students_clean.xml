@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<report threshold="60">
+    <summary>
+        <overall count="12" mean="67.83" min="39" max="91" />
+        <branch name="CIVIL" count="2" mean="64.0" min="56" max="72" />
+        <branch name="CSE" count="4" mean="73.0" min="45" max="88" />
+        <branch name="ECE" count="3" mean="68.0" min="39" max="91" />
+        <branch name="MECH" count="3" mean="63.33" min="59" max="68" />
+    </summary>
+    <students>
+        <student id="S01">
+            <name>Aarav Mehta</name>
+            <branch>CSE</branch>
+            <score>82</score>
+            <status>Pass</status>
+        </student>
+        <student id="S02">
+            <name>Diya Patel</name>
+            <branch>ECE</branch>
+            <score>74</score>
+            <status>Pass</status>
+        </student>
+        <student id="S04">
+            <name>Isha Nair</name>
+            <branch>MECH</branch>
+            <score>68</score>
+            <status>Pass</status>
+        </student>
+        <student id="S05">
+            <name>Kabir Singh</name>
+            <branch>ECE</branch>
+            <score>91</score>
+            <status>Pass</status>
+        </student>
+        <student id="S07">
+            <name>Vihaan Rao</name>
+            <branch>MECH</branch>
+            <score>63</score>
+            <status>Pass</status>
+        </student>
+        <student id="S08">
+            <name>Anaya Das</name>
+            <branch>CSE</branch>
+            <score>88</score>
+            <status>Pass</status>
+        </student>
+        <student id="S09">
+            <name>Arjun Kapoor</name>
+            <branch>CIVIL</branch>
+            <score>72</score>
+            <status>Pass</status>
+        </student>
+        <student id="S11">
+            <name>Dev Malhotra</name>
+            <branch>CSE</branch>
+            <score>77</score>
+            <status>Pass</status>
+        </student>
+    </students>
+</report>
