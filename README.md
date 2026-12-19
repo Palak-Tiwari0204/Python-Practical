@@ -1,8 +1,8 @@
 ﻿# Python-Practical
 # Python Programming Practical
 
-**Name:** <Palak Tiwari>
-**Roll No:** <RU-25-10942>
+**Name:** Palak Tiwari
+**Roll No:** RU-25-10942
 
 ## Questions Attempted
 
