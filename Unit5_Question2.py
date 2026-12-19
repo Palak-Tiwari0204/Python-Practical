@@ -1,5 +1,5 @@
-# Name     : <Your Name>
-# Roll No  : <Your Roll No>
+# Name     : Palak Tiwari
+# Roll No  : RU-25-10942
 # Unit     : 5
 # Question : 5.2
 """Multi-Chart Student Performance Report (Pandas + Matplotlib)."""
