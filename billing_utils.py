@@ -1,5 +1,5 @@
-# Name     : <Your Name>
-# Roll No  : <Your Roll No>
+# Name     : Palak Tiwari
+# Roll No  : RU-25-10942
 # Unit     : 2
 # Question : 2.1 (helper module)
 """Helper functions for the retail billing system."""
